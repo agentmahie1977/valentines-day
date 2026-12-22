@@ -1,0 +1,303 @@
+1
+00:00:00,900 --> 00:00:03,643
+Your farm samples have reached the lab.
+
+2
+00:00:03,763 --> 00:00:09,599
+Today we tour the reagents and equipment for the haemagglutination test, or HA test.
+
+3
+00:00:09,719 --> 00:00:14,852
+For each item we ask: what is it, why is it there, and how is it stored?
+
+4
+00:00:14,972 --> 00:00:17,796
+This is an overview, not a protocol.
+
+5
+00:00:20,116 --> 00:00:25,552
+Some viruses carry haemagglutinin, which binds to receptors on red blood cells.
+
+6
+00:00:25,672 --> 00:00:29,862
+The virus particles link the cells together, and they clump.
+
+7
+00:00:29,982 --> 00:00:32,041
+That is haemagglutination.
+
+8
+00:00:32,161 --> 00:00:36,876
+In influenza, haemagglutinin binds to sialic acid on the red cell.
+
+9
+00:00:36,996 --> 00:00:42,634
+Avian influenza and Newcastle disease viruses can both clump chicken red cells.
+
+10
+00:00:42,754 --> 00:00:50,207
+In the method of the World Organisation for Animal Health, or WOAH, the material tested is fluid from inoculated eggs.
+
+11
+00:00:50,327 --> 00:00:53,900
+So there are steps between your swab and this plate.
+
+12
+00:00:56,220 --> 00:01:00,329
+First, the buffer: phosphate buffered saline, or PBS.
+
+13
+00:01:00,449 --> 00:01:03,084
+It is salts plus a phosphate buffer.
+
+14
+00:01:03,204 --> 00:01:06,764
+It is there as the diluent, and it helps regulate pH.
+
+15
+00:01:06,884 --> 00:01:09,272
+WOAH specifies isotonic PBS.
+
+16
+00:01:09,392 --> 00:01:13,637
+Isotonic means it causes no change in the state of the red cells.
+
+17
+00:01:13,757 --> 00:01:23,531
+One United States Department of Agriculture, or USDA, protocol autoclaves it, then stores it at 4 to 25 degrees Celsius.
+
+18
+00:01:25,851 --> 00:01:29,610
+Next, red blood cells, which the virus clumps.
+
+19
+00:01:29,730 --> 00:01:36,759
+WOAH's method pools cells from at least three specific pathogen free or specific antibody negative chickens.
+
+20
+00:01:36,879 --> 00:01:42,456
+They go into Alsever's solution, a common anticoagulant kept in the refrigerator.
+
+21
+00:01:42,576 --> 00:01:45,388
+Before use, the cells are washed in PBS.
+
+22
+00:01:45,508 --> 00:01:49,173
+Published manuals differ on how long washed cells keep.
+
+23
+00:01:49,293 --> 00:01:57,363
+At 4 degrees, the USDA protocol keeps blood in Alsever's for up to two weeks, and washed cells for up to one week.
+
+24
+00:01:57,483 --> 00:02:05,346
+The Food and Agriculture Organization, or FAO, expects cells in PBS to haemolyse after one to two days.
+
+25
+00:02:05,466 --> 00:02:10,791
+The preparations differ in strength, so follow your own lab's validated procedure.
+
+26
+00:02:10,911 --> 00:02:15,987
+Red or pink fluid above the settled cells means haemolysis: discard them.
+
+27
+00:02:18,307 --> 00:02:21,227
+Controls ensure the validity of the test.
+
+28
+00:02:21,347 --> 00:02:24,936
+The positive control should always clump the cells.
+
+29
+00:02:25,056 --> 00:02:27,537
+The negative control never should.
+
+30
+00:02:27,657 --> 00:02:33,886
+The red cell control, just buffer and cells, shows normal settling without self-clumping.
+
+31
+00:02:34,006 --> 00:02:39,975
+WOAH says to run positive and negative control antigens with each test, as appropriate.
+
+32
+00:02:40,095 --> 00:02:45,595
+The USDA protocol stores diluted positive control antigen at 4 degrees.
+
+33
+00:02:45,715 --> 00:02:49,598
+For other controls, follow the supplier's instructions.
+
+34
+00:02:51,918 --> 00:02:57,134
+The test happens in a plastic plate, where cells settle into a pattern we can read.
+
+35
+00:02:57,254 --> 00:03:00,799
+WOAH's recommended example uses V-bottom wells.
+
+36
+00:03:00,919 --> 00:03:05,863
+Cells settle faster there, with better contrast, than in U-bottom wells.
+
+37
+00:03:05,983 --> 00:03:09,957
+U-bottom plates can be used, but read them with care.
+
+38
+00:03:10,077 --> 00:03:12,617
+No clumping gives a sharp button.
+
+39
+00:03:12,737 --> 00:03:15,124
+Clumping gives a diffuse film.
+
+40
+00:03:15,244 --> 00:03:20,207
+When the plate is tilted, cells that have not clumped stream in a tear shape.
+
+41
+00:03:20,327 --> 00:03:24,292
+A lid or sealing tape covers the plate while cells settle.
+
+42
+00:03:24,412 --> 00:03:28,940
+To store empty plates, follow the manufacturer's instructions.
+
+43
+00:03:31,260 --> 00:03:36,250
+Micropipettes are precision instruments that use disposable plastic tips.
+
+44
+00:03:36,370 --> 00:03:39,009
+They are there to move liquid into the wells.
+
+45
+00:03:39,129 --> 00:03:42,592
+A multichannel pipette fills several wells at once.
+
+46
+00:03:42,712 --> 00:03:45,983
+Check that every tip holds the same volume.
+
+47
+00:03:46,103 --> 00:03:50,956
+In use, keep the pipette upright, so liquid does not run into the shaft.
+
+48
+00:03:51,076 --> 00:03:53,370
+Do not leave it lying on the bench.
+
+49
+00:03:53,490 --> 00:03:55,327
+Never pipette by mouth.
+
+50
+00:03:55,447 --> 00:04:00,303
+To store pipettes and tips, follow the manufacturer's instructions.
+
+51
+00:04:02,623 --> 00:04:05,637
+The centrifuge is there for washing red cells.
+
+52
+00:04:05,757 --> 00:04:11,332
+It spins them into a pellet, and the PBS and the pale buffy coat above are removed.
+
+53
+00:04:11,452 --> 00:04:16,936
+The refrigerator in the USDA protocol runs at 4 degrees, plus or minus 2.
+
+54
+00:04:17,056 --> 00:04:22,378
+It holds Alsever's solution, red cells and diluted positive control.
+
+55
+00:04:22,498 --> 00:04:26,404
+Look after both machines as the manufacturer instructs.
+
+56
+00:04:28,724 --> 00:04:38,972
+Basic personal protective equipment, or PPE, means a long-sleeved coat or gown, closed-toe footwear, disposable gloves and safety glasses.
+
+57
+00:04:39,092 --> 00:04:41,438
+Take them off when leaving the lab.
+
+58
+00:04:41,558 --> 00:04:44,900
+Masks or respirators depend on the risk assessment.
+
+59
+00:04:45,020 --> 00:04:51,118
+Work that may splash or create aerosols needs a biosafety cabinet or similar containment.
+
+60
+00:04:51,238 --> 00:04:57,512
+Newcastle disease viruses may infect people, usually causing transient conjunctivitis.
+
+61
+00:04:57,632 --> 00:05:03,483
+H5N1 influenza in people ranges widely, up to severe disease and death.
+
+62
+00:05:03,603 --> 00:05:13,177
+Virus isolation that may involve high pathogenicity avian influenza needs stricter protection, including a respirator and a biosafety cabinet.
+
+63
+00:05:15,497 --> 00:05:20,962
+Waste is autoclaved, incinerated or otherwise decontaminated before disposal.
+
+64
+00:05:21,082 --> 00:05:24,722
+Infectious material never goes down a sink or drain.
+
+65
+00:05:24,842 --> 00:05:29,446
+Sharps go into labelled containers that resist leaks and punctures.
+
+66
+00:05:29,566 --> 00:05:35,129
+Contaminated material is labelled and moved in robust containers, without spills.
+
+67
+00:05:35,249 --> 00:05:41,697
+On surfaces, do not rely on alcohol alone, and give disinfectants the right contact time.
+
+68
+00:05:44,017 --> 00:05:47,302
+Finally, what can the HA test not tell us?
+
+69
+00:05:47,422 --> 00:05:51,392
+It cannot tell infectious particles from degraded ones.
+
+70
+00:05:51,512 --> 00:05:58,203
+It cannot name the virus: some other viruses and some bacteria also clump chicken red cells.
+
+71
+00:05:58,323 --> 00:06:04,629
+So a positive result needs a further test, such as haemagglutination inhibition, or HI.
+
+72
+00:06:04,749 --> 00:06:07,820
+A negative result does not exclude virus.
+
+73
+00:06:07,940 --> 00:06:13,636
+Some virulent Newcastle disease viruses from cormorants no longer clump chicken cells.
+
+74
+00:06:13,756 --> 00:06:16,965
+That is our kit, from buffer to refrigerator.
+
+75
+00:06:17,085 --> 00:06:20,898
+Next time: the rapid test, then the full test.
+
+76
+00:06:21,018 --> 00:06:22,778
+Thank you for watching.

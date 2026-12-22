@@ -1,0 +1,670 @@
+{
+ "dur": 384.19895691609975,
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Opening: your sample arrives",
+   "start": 0,
+   "dur": 19.216,
+   "sent": [
+    {
+     "t": 0.9,
+     "d": 2.543,
+     "text": "Your farm samples have reached the lab."
+    },
+    {
+     "t": 3.763,
+     "d": 5.636,
+     "text": "Today we tour the reagents and equipment for the haemagglutination test, or HA test."
+    },
+    {
+     "t": 9.72,
+     "d": 4.933,
+     "text": "For each item we ask: what is it, why is it there, and how is it stored?"
+    },
+    {
+     "t": 14.972,
+     "d": 2.624,
+     "text": "This is an overview, not a protocol."
+    }
+   ],
+   "items": [
+    {
+     "text": "Haemagglutination (HA) test",
+     "s": 1
+    },
+    {
+     "text": "US texts write \"hemagglutination\"",
+     "s": 1
+    },
+    {
+     "text": "What? Why? Stored how?",
+     "s": 2
+    },
+    {
+     "text": "Overview, not a protocol. Sample preparation is not covered",
+     "s": 3
+    }
+   ],
+   "src": ""
+  },
+  {
+   "n": 2,
+   "title": "What the HA test shows",
+   "start": 19.216,
+   "dur": 36.105,
+   "sent": [
+    {
+     "t": 0.9,
+     "d": 5.236,
+     "text": "Some viruses carry haemagglutinin, which binds to receptors on red blood cells."
+    },
+    {
+     "t": 6.456,
+     "d": 3.99,
+     "text": "The virus particles link the cells together, and they clump."
+    },
+    {
+     "t": 10.766,
+     "d": 1.859,
+     "text": "That is haemagglutination."
+    },
+    {
+     "t": 12.945,
+     "d": 4.515,
+     "text": "In influenza, haemagglutinin binds to sialic acid on the red cell."
+    },
+    {
+     "t": 17.78,
+     "d": 5.439,
+     "text": "Avian influenza and Newcastle disease viruses can both clump chicken red cells."
+    },
+    {
+     "t": 23.538,
+     "d": 7.253,
+     "text": "In the method of the World Organisation for Animal Health, or WOAH, the material tested is fluid from inoculated eggs."
+    },
+    {
+     "t": 31.111,
+     "d": 3.373,
+     "text": "So there are steps between your swab and this plate."
+    }
+   ],
+   "items": [
+    {
+     "text": "Virus links red cells = haemagglutination",
+     "s": 1
+    },
+    {
+     "text": "Tested here: fluid from inoculated eggs, not the swab itself",
+     "s": 5
+    }
+   ],
+   "src": "Sources: WOAH Terrestrial Manual, Ch. 3.3.4; FAO 2002/22, s10; Wilson 2017; Miller & Torchetti 2014"
+  },
+  {
+   "n": 3,
+   "title": "Buffer: PBS",
+   "start": 55.321,
+   "dur": 29.63,
+   "sent": [
+    {
+     "t": 0.9,
+     "d": 3.908,
+     "text": "First, the buffer: phosphate buffered saline, or PBS."
+    },
+    {
+     "t": 5.128,
+     "d": 2.435,
+     "text": "It is salts plus a phosphate buffer."
+    },
+    {
+     "t": 7.884,
+     "d": 3.359,
+     "text": "It is there as the diluent, and it helps regulate pH."
+    },
+    {
+     "t": 11.563,
+     "d": 2.188,
+     "text": "WOAH specifies isotonic PBS."
+    },
+    {
+     "t": 14.072,
+     "d": 4.045,
+     "text": "Isotonic means it causes no change in the state of the red cells."
+    },
+    {
+     "t": 18.436,
+     "d": 9.574,
+     "text": "One United States Department of Agriculture, or USDA, protocol autoclaves it, then stores it at 4 to 25 degrees Celsius."
+    }
+   ],
+   "items": [
+    {
+     "text": "PBS: the diluent",
+     "s": 2
+    },
+    {
+     "text": "Isotonic, pH 7.0-7.4 (WOAH)",
+     "s": 3
+    },
+    {
+     "text": "Store: 4-25 \u00b0C after autoclaving (USDA)",
+     "s": 5
+    }
+   ],
+   "src": "Sources: WOAH Terrestrial Manual, Ch. 3.3.4; USDA VIRPRO0096.06; FAO 2002/22; Tran 2024"
+  },
+  {
+   "n": 4,
+   "title": "Red blood cells and Alsever's solution",
+   "start": 84.951,
+   "dur": 52.456,
+   "sent": [
+    {
+     "t": 0.9,
+     "d": 3.559,
+     "text": "Next, red blood cells, which the virus clumps."
+    },
+    {
+     "t": 4.779,
+     "d": 6.829,
+     "text": "WOAH's method pools cells from at least three specific pathogen free or specific antibody negative chickens."
+    },
+    {
+     "t": 11.928,
+     "d": 5.377,
+     "text": "They go into Alsever's solution, a common anticoagulant kept in the refrigerator."
+    },
+    {
+     "t": 17.625,
+     "d": 2.612,
+     "text": "Before use, the cells are washed in PBS."
+    },
+    {
+     "t": 20.557,
+     "d": 3.465,
+     "text": "Published manuals differ on how long washed cells keep."
+    },
+    {
+     "t": 24.342,
+     "d": 7.87,
+     "text": "At 4 degrees, the USDA protocol keeps blood in Alsever's for up to two weeks, and washed cells for up to one week."
+    },
+    {
+     "t": 32.532,
+     "d": 7.663,
+     "text": "The Food and Agriculture Organization, or FAO, expects cells in PBS to haemolyse after one to two days."
+    },
+    {
+     "t": 40.515,
+     "d": 5.125,
+     "text": "The preparations differ in strength, so follow your own lab's validated procedure."
+    },
+    {
+     "t": 45.96,
+     "d": 4.876,
+     "text": "Red or pink fluid above the settled cells means haemolysis: discard them."
+    }
+   ],
+   "items": [
+    {
+     "text": "Alsever's: anticoagulant, refrigerate",
+     "s": 2
+    },
+    {
+     "text": "Blood in Alsever's: up to 2 weeks at 4 \u00b0C (USDA)",
+     "s": 5
+    },
+    {
+     "text": "Washed cells: USDA up to 1 week, FAO 1-2 days, both at 4 \u00b0C",
+     "s": 6
+    },
+    {
+     "text": "Follow your lab's validated procedure",
+     "s": 7
+    },
+    {
+     "text": "Pink fluid = discard",
+     "s": 8
+    }
+   ],
+   "src": "Sources: WOAH Terrestrial Manual, Ch. 3.3.4; USDA VIRPRO0096.06; FAO 2002/22, s8 and App. 3"
+  },
+  {
+   "n": 5,
+   "title": "Controls",
+   "start": 137.407,
+   "dur": 33.611,
+   "sent": [
+    {
+     "t": 0.9,
+     "d": 2.72,
+     "text": "Controls ensure the validity of the test."
+    },
+    {
+     "t": 3.94,
+     "d": 3.389,
+     "text": "The positive control should always clump the cells."
+    },
+    {
+     "t": 7.649,
+     "d": 2.281,
+     "text": "The negative control never should."
+    },
+    {
+     "t": 10.25,
+     "d": 6.03,
+     "text": "The red cell control, just buffer and cells, shows normal settling without self-clumping."
+    },
+    {
+     "t": 16.6,
+     "d": 5.768,
+     "text": "WOAH says to run positive and negative control antigens with each test, as appropriate."
+    },
+    {
+     "t": 22.688,
+     "d": 5.301,
+     "text": "The USDA protocol stores diluted positive control antigen at 4 degrees."
+    },
+    {
+     "t": 28.309,
+     "d": 3.683,
+     "text": "For other controls, follow the supplier's instructions."
+    }
+   ],
+   "items": [
+    {
+     "text": "Positive: always clumps",
+     "s": 1
+    },
+    {
+     "text": "Negative: never clumps",
+     "s": 2
+    },
+    {
+     "text": "Cell control: buffer + cells",
+     "s": 3
+    },
+    {
+     "text": "Diluted positive control: 4 \u00b0C (USDA)",
+     "s": 5
+    }
+   ],
+   "src": "Sources: FAO 2002/22, s10; WOAH Terrestrial Manual, Ch. 3.3.4; USDA VIRPRO0096.06"
+  },
+  {
+   "n": 6,
+   "title": "Plates",
+   "start": 171.019,
+   "dur": 39.341,
+   "sent": [
+    {
+     "t": 0.9,
+     "d": 5.016,
+     "text": "The test happens in a plastic plate, where cells settle into a pattern we can read."
+    },
+    {
+     "t": 6.236,
+     "d": 3.345,
+     "text": "WOAH's recommended example uses V-bottom wells."
+    },
+    {
+     "t": 9.9,
+     "d": 4.744,
+     "text": "Cells settle faster there, with better contrast, than in U-bottom wells."
+    },
+    {
+     "t": 14.965,
+     "d": 3.774,
+     "text": "U-bottom plates can be used, but read them with care."
+    },
+    {
+     "t": 19.059,
+     "d": 2.34,
+     "text": "No clumping gives a sharp button."
+    },
+    {
+     "t": 21.718,
+     "d": 2.187,
+     "text": "Clumping gives a diffuse film."
+    },
+    {
+     "t": 24.226,
+     "d": 4.763,
+     "text": "When the plate is tilted, cells that have not clumped stream in a tear shape."
+    },
+    {
+     "t": 29.309,
+     "d": 3.765,
+     "text": "A lid or sealing tape covers the plate while cells settle."
+    },
+    {
+     "t": 33.394,
+     "d": 4.327,
+     "text": "To store empty plates, follow the manufacturer's instructions."
+    }
+   ],
+   "items": [
+    {
+     "text": "V-bottom or U-bottom",
+     "s": 1
+    },
+    {
+     "text": "Button = negative",
+     "s": 4
+    },
+    {
+     "text": "Film = positive",
+     "s": 5
+    },
+    {
+     "text": "Tilted negative = tear shape",
+     "s": 6
+    },
+    {
+     "text": "Cover while cells settle",
+     "s": 7
+    },
+    {
+     "text": "Empty plates: follow the manufacturer's instructions",
+     "s": 8
+    }
+   ],
+   "src": "Sources: WOAH Terrestrial Manual, Ch. 3.3.4; FAO 2002/22, s10; USDA VIRPRO0096.06"
+  },
+  {
+   "n": 7,
+   "title": "Pipettes and tips",
+   "start": 210.36,
+   "dur": 31.364,
+   "sent": [
+    {
+     "t": 0.9,
+     "d": 4.79,
+     "text": "Micropipettes are precision instruments that use disposable plastic tips."
+    },
+    {
+     "t": 6.01,
+     "d": 2.439,
+     "text": "They are there to move liquid into the wells."
+    },
+    {
+     "t": 8.769,
+     "d": 3.263,
+     "text": "A multichannel pipette fills several wells at once."
+    },
+    {
+     "t": 12.352,
+     "d": 3.072,
+     "text": "Check that every tip holds the same volume."
+    },
+    {
+     "t": 15.744,
+     "d": 4.652,
+     "text": "In use, keep the pipette upright, so liquid does not run into the shaft."
+    },
+    {
+     "t": 20.716,
+     "d": 2.095,
+     "text": "Do not leave it lying on the bench."
+    },
+    {
+     "t": 23.131,
+     "d": 1.637,
+     "text": "Never pipette by mouth."
+    },
+    {
+     "t": 25.088,
+     "d": 4.656,
+     "text": "To store pipettes and tips, follow the manufacturer's instructions."
+    }
+   ],
+   "items": [
+    {
+     "text": "Keep it upright",
+     "s": 4
+    },
+    {
+     "text": "Same volume in every tip",
+     "s": 3
+    },
+    {
+     "text": "Never by mouth",
+     "s": 6
+    },
+    {
+     "text": "Storage: follow the manufacturer's instructions",
+     "s": 7
+    }
+   ],
+   "src": "Sources: FAO 2002/22, s2; WOAH Terrestrial Manual, Ch. 1.1.4"
+  },
+  {
+   "n": 8,
+   "title": "Centrifuge and refrigerator",
+   "start": 241.724,
+   "dur": 26.101,
+   "sent": [
+    {
+     "t": 0.9,
+     "d": 2.814,
+     "text": "The centrifuge is there for washing red cells."
+    },
+    {
+     "t": 4.034,
+     "d": 5.374,
+     "text": "It spins them into a pellet, and the PBS and the pale buffy coat above are removed."
+    },
+    {
+     "t": 9.728,
+     "d": 5.284,
+     "text": "The refrigerator in the USDA protocol runs at 4 degrees, plus or minus 2."
+    },
+    {
+     "t": 15.333,
+     "d": 5.122,
+     "text": "It holds Alsever's solution, red cells and diluted positive control."
+    },
+    {
+     "t": 20.774,
+     "d": 3.706,
+     "text": "Look after both machines as the manufacturer instructs."
+    }
+   ],
+   "items": [
+    {
+     "text": "Centrifuge: pellets the cells",
+     "s": 1
+    },
+    {
+     "text": "Refrigerator: 4 \u00b1 2 \u00b0C",
+     "s": 2
+    },
+    {
+     "text": "Care: follow the manufacturer's instructions",
+     "s": 4
+    }
+   ],
+   "src": "Source: USDA VIRPRO0096.06"
+  },
+  {
+   "n": 9,
+   "title": "Personal protective equipment",
+   "start": 267.824,
+   "dur": 46.773,
+   "sent": [
+    {
+     "t": 0.9,
+     "d": 10.048,
+     "text": "Basic personal protective equipment, or PPE, means a long-sleeved coat or gown, closed-toe footwear, disposable gloves and safety glasses."
+    },
+    {
+     "t": 11.268,
+     "d": 2.145,
+     "text": "Take them off when leaving the lab."
+    },
+    {
+     "t": 13.734,
+     "d": 3.142,
+     "text": "Masks or respirators depend on the risk assessment."
+    },
+    {
+     "t": 17.196,
+     "d": 5.898,
+     "text": "Work that may splash or create aerosols needs a biosafety cabinet or similar containment."
+    },
+    {
+     "t": 23.414,
+     "d": 6.074,
+     "text": "Newcastle disease viruses may infect people, usually causing transient conjunctivitis."
+    },
+    {
+     "t": 29.808,
+     "d": 5.651,
+     "text": "H5N1 influenza in people ranges widely, up to severe disease and death."
+    },
+    {
+     "t": 35.779,
+     "d": 9.374,
+     "text": "Virus isolation that may involve high pathogenicity avian influenza needs stricter protection, including a respirator and a biosafety cabinet."
+    }
+   ],
+   "items": [
+    {
+     "text": "Coat, closed shoes, gloves, glasses",
+     "s": 0
+    },
+    {
+     "text": "Mask or respirator: by risk assessment",
+     "s": 2
+    },
+    {
+     "text": "Possible HPAI virus isolation: respirator + Class II or III cabinet (WOAH, minimum)",
+     "s": 6
+    }
+   ],
+   "src": "Sources: WOAH Terrestrial Manual, Ch. 1.1.4 and Ch. 3.3.4 App.; CDC MMWR 2012;61(1); Alexander 2000; Drehoff 2024"
+  },
+  {
+   "n": 10,
+   "title": "Waste",
+   "start": 314.597,
+   "dur": 28.52,
+   "sent": [
+    {
+     "t": 0.9,
+     "d": 5.265,
+     "text": "Waste is autoclaved, incinerated or otherwise decontaminated before disposal."
+    },
+    {
+     "t": 6.485,
+     "d": 3.441,
+     "text": "Infectious material never goes down a sink or drain."
+    },
+    {
+     "t": 10.245,
+     "d": 4.404,
+     "text": "Sharps go into labelled containers that resist leaks and punctures."
+    },
+    {
+     "t": 14.97,
+     "d": 5.363,
+     "text": "Contaminated material is labelled and moved in robust containers, without spills."
+    },
+    {
+     "t": 20.653,
+     "d": 6.247,
+     "text": "On surfaces, do not rely on alcohol alone, and give disinfectants the right contact time."
+    }
+   ],
+   "items": [
+    {
+     "text": "Decontaminate before disposal",
+     "s": 0
+    },
+    {
+     "text": "Nothing infectious down the sink",
+     "s": 1
+    },
+    {
+     "text": "Sharps: labelled, puncture-resistant",
+     "s": 2
+    }
+   ],
+   "src": "Sources: WOAH Terrestrial Manual, Ch. 1.1.4; CDC MMWR 2012;61(1)"
+  },
+  {
+   "n": 11,
+   "title": "Limits, recap and next videos",
+   "start": 343.117,
+   "dur": 41.082,
+   "sent": [
+    {
+     "t": 0.9,
+     "d": 3.086,
+     "text": "Finally, what can the HA test not tell us?"
+    },
+    {
+     "t": 4.306,
+     "d": 3.769,
+     "text": "It cannot tell infectious particles from degraded ones."
+    },
+    {
+     "t": 8.395,
+     "d": 6.491,
+     "text": "It cannot name the virus: some other viruses and some bacteria also clump chicken red cells."
+    },
+    {
+     "t": 15.206,
+     "d": 6.107,
+     "text": "So a positive result needs a further test, such as haemagglutination inhibition, or HI."
+    },
+    {
+     "t": 21.632,
+     "d": 2.87,
+     "text": "A negative result does not exclude virus."
+    },
+    {
+     "t": 24.823,
+     "d": 5.496,
+     "text": "Some virulent Newcastle disease viruses from cormorants no longer clump chicken cells."
+    },
+    {
+     "t": 30.639,
+     "d": 3.009,
+     "text": "That is our kit, from buffer to refrigerator."
+    },
+    {
+     "t": 33.968,
+     "d": 3.613,
+     "text": "Next time: the rapid test, then the full test."
+    },
+    {
+     "t": 37.901,
+     "d": 1.56,
+     "text": "Thank you for watching."
+    }
+   ],
+   "items": [
+    {
+     "text": "Kit: buffer, red cells, controls, plates, pipettes, centrifuge, refrigerator",
+     "s": 6
+    },
+    {
+     "text": "Positive: confirm with a further test, e.g. HI",
+     "s": 3
+    },
+    {
+     "text": "Negative: does not exclude virus",
+     "s": 4
+    },
+    {
+     "text": "Next: rapid HA, full HA",
+     "s": 7
+    }
+   ],
+   "src": "Sources: FAO 2002/22, s10; WOAH Terrestrial Manual, Ch. 3.3.4; Miller & Torchetti 2014"
+  }
+ ]
+}
