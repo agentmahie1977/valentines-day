@@ -1,8 +1,14 @@
-"""Read the approved script, speak each sentence with espeak-ng (guide voice), write timeline.json, guide.wav and captions.srt."""
-import re,json,subprocess,wave,os
+"""Read the approved script, speak each sentence, write timeline.json, guide.wav and captions.srt.
+Usage: timeline.py [path/to/piper-voice.onnx]   (no argument: use the recordings in narration/, else espeak-ng)"""
+import json,os,re,subprocess,sys,wave
+PIPER=None
+if len(sys.argv)>1:
+    from piper_tts import PiperVoice,SynthesisConfig
+    PIPER=PiperVoice.load(sys.argv[1]); CFG=SynthesisConfig(length_scale=1.12,noise_scale=0.5)
 RATE='158'; GAP=0.32; LEAD=0.9; TAIL=1.3; SR=22050
 REVEAL={1:[1,1,2,3],2:[1,5],3:[2,3,5],4:[2,5,6,7,8],5:[1,2,3,5],6:[1,4,5,6,7,8],7:[4,3,6,7],8:[1,2,4],9:[0,2,6],10:[0,1,2],11:[6,3,4,7]}
 SAY=[('WOAH','Whoa'),("Alsever's",'Allsevers'),('H5N1','H 5 N 1'),('PBS','P B S'),('USDA','U S D A'),('FAO','F A O'),('PPE','P P E'),(' HI.',' H I.'),('HA test','H A test')]
+if PIPER: SAY=[('WOAH','[[dˈʌbəljuː ˈəʊ ˈeɪ ˈeɪtʃ]]'),('FAO','[[ˈɛf ˈeɪ ˈəʊ]]'),('Newcastle','[[nˈuːkˌasəl]]'),('sialic','[[saɪˈælɪk]]'),('H5N1','H 5 N 1'),('HA test','[[ˈeɪtʃ ˈeɪ]] test'),(' HI.',' [[ˈeɪtʃ ˈaɪ]].')]
 s=open('../2_script.md').read(); scenes=[]; t=0; pcm=b''; srt=[]
 def sil(d): return b'\0\0'*int(d*SR)
 for x in re.split(r'(?m)^## (?=Scene)',s)[1:]:
@@ -15,7 +21,11 @@ for x in re.split(r'(?m)^## (?=Scene)',s)[1:]:
     for q in re.split(r'(?<=[.?])\s+(?=[A-Z])',nar):
         say=q
         for a,b in SAY: say=say.replace(a,b)
-        f='build/q.wav'; subprocess.run(['espeak-ng','-v','en-gb-x-rp','-s',RATE,'-w',f,say],check=True)
+        f=f'narration/{len(srt):02d}.wav'  # checked recordings; replace these files to change the voice
+        if os.path.exists(f) and not PIPER: pass
+        elif PIPER:
+            with wave.open(f,'wb') as o: PIPER.synthesize_wav(say,o,syn_config=CFG)
+        else: subprocess.run(['espeak-ng','-v','en-gb-x-rp','-s',RATE,'-w',f,say],check=True)
         w=wave.open(f); assert w.getframerate()==SR; d=w.readframes(w.getnframes()); L=len(d)/2/SR
         S.append({'t':round(t-st,3),'d':round(L,3),'text':q}); srt.append((t,t+L,q)); pcm+=d+sil(GAP); t+=len(d)/2/SR+int(GAP*SR)/SR
     pcm+=sil(TAIL); t=len(pcm)/2/SR

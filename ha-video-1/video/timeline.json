@@ -1,30 +1,30 @@
 {
- "dur": 384.19895691609975,
+ "dur": 411.3180045351474,
  "scenes": [
   {
    "n": 1,
    "title": "Opening: your sample arrives",
    "start": 0,
-   "dur": 19.216,
+   "dur": 20.397,
    "sent": [
     {
      "t": 0.9,
-     "d": 2.543,
+     "d": 2.566,
      "text": "Your farm samples have reached the lab."
     },
     {
-     "t": 3.763,
-     "d": 5.636,
+     "t": 3.786,
+     "d": 7.036,
      "text": "Today we tour the reagents and equipment for the haemagglutination test, or HA test."
     },
     {
-     "t": 9.72,
-     "d": 4.933,
+     "t": 11.142,
+     "d": 4.772,
      "text": "For each item we ask: what is it, why is it there, and how is it stored?"
     },
     {
-     "t": 14.972,
-     "d": 2.624,
+     "t": 16.234,
+     "d": 2.543,
      "text": "This is an overview, not a protocol."
     }
    ],
@@ -51,42 +51,42 @@
   {
    "n": 2,
    "title": "What the HA test shows",
-   "start": 19.216,
-   "dur": 36.105,
+   "start": 20.397,
+   "dur": 39.259,
    "sent": [
     {
      "t": 0.9,
-     "d": 5.236,
+     "d": 5.898,
      "text": "Some viruses carry haemagglutinin, which binds to receptors on red blood cells."
     },
     {
-     "t": 6.456,
-     "d": 3.99,
+     "t": 7.118,
+     "d": 3.495,
      "text": "The virus particles link the cells together, and they clump."
     },
     {
-     "t": 10.766,
-     "d": 1.859,
+     "t": 10.933,
+     "d": 1.579,
      "text": "That is haemagglutination."
     },
     {
-     "t": 12.945,
-     "d": 4.515,
+     "t": 12.832,
+     "d": 5.259,
      "text": "In influenza, haemagglutinin binds to sialic acid on the red cell."
     },
     {
-     "t": 17.78,
-     "d": 5.439,
+     "t": 18.411,
+     "d": 6.351,
      "text": "Avian influenza and Newcastle disease viruses can both clump chicken red cells."
     },
     {
-     "t": 23.538,
-     "d": 7.253,
+     "t": 25.082,
+     "d": 9.044,
      "text": "In the method of the World Organisation for Animal Health, or WOAH, the material tested is fluid from inoculated eggs."
     },
     {
-     "t": 31.111,
-     "d": 3.373,
+     "t": 34.446,
+     "d": 3.193,
      "text": "So there are steps between your swab and this plate."
     }
    ],
@@ -105,37 +105,37 @@
   {
    "n": 3,
    "title": "Buffer: PBS",
-   "start": 55.321,
-   "dur": 29.63,
+   "start": 59.656,
+   "dur": 33.911,
    "sent": [
     {
      "t": 0.9,
-     "d": 3.908,
+     "d": 4.667,
      "text": "First, the buffer: phosphate buffered saline, or PBS."
     },
     {
-     "t": 5.128,
-     "d": 2.435,
+     "t": 5.887,
+     "d": 2.357,
      "text": "It is salts plus a phosphate buffer."
     },
     {
-     "t": 7.884,
-     "d": 3.359,
+     "t": 8.564,
+     "d": 4.191,
      "text": "It is there as the diluent, and it helps regulate pH."
     },
     {
-     "t": 11.563,
-     "d": 2.188,
+     "t": 13.075,
+     "d": 4.458,
      "text": "WOAH specifies isotonic PBS."
     },
     {
-     "t": 14.072,
-     "d": 4.045,
+     "t": 17.853,
+     "d": 4.354,
      "text": "Isotonic means it causes no change in the state of the red cells."
     },
     {
-     "t": 18.436,
-     "d": 9.574,
+     "t": 22.527,
+     "d": 9.764,
      "text": "One United States Department of Agriculture, or USDA, protocol autoclaves it, then stores it at 4 to 25 degrees Celsius."
     }
    ],
@@ -158,52 +158,52 @@
   {
    "n": 4,
    "title": "Red blood cells and Alsever's solution",
-   "start": 84.951,
-   "dur": 52.456,
+   "start": 93.567,
+   "dur": 57.046,
    "sent": [
     {
      "t": 0.9,
-     "d": 3.559,
+     "d": 3.692,
      "text": "Next, red blood cells, which the virus clumps."
     },
     {
-     "t": 4.779,
-     "d": 6.829,
+     "t": 4.912,
+     "d": 8.429,
      "text": "WOAH's method pools cells from at least three specific pathogen free or specific antibody negative chickens."
     },
     {
-     "t": 11.928,
-     "d": 5.377,
+     "t": 13.661,
+     "d": 5.538,
      "text": "They go into Alsever's solution, a common anticoagulant kept in the refrigerator."
     },
     {
-     "t": 17.625,
-     "d": 2.612,
+     "t": 19.519,
+     "d": 3.889,
      "text": "Before use, the cells are washed in PBS."
     },
     {
-     "t": 20.557,
-     "d": 3.465,
+     "t": 23.728,
+     "d": 3.657,
      "text": "Published manuals differ on how long washed cells keep."
     },
     {
-     "t": 24.342,
-     "d": 7.87,
+     "t": 27.705,
+     "d": 8.092,
      "text": "At 4 degrees, the USDA protocol keeps blood in Alsever's for up to two weeks, and washed cells for up to one week."
     },
     {
-     "t": 32.532,
-     "d": 7.663,
+     "t": 36.117,
+     "d": 8.487,
      "text": "The Food and Agriculture Organization, or FAO, expects cells in PBS to haemolyse after one to two days."
     },
     {
-     "t": 40.515,
-     "d": 5.125,
+     "t": 44.924,
+     "d": 5.341,
      "text": "The preparations differ in strength, so follow your own lab's validated procedure."
     },
     {
-     "t": 45.96,
-     "d": 4.876,
+     "t": 50.585,
+     "d": 4.841,
      "text": "Red or pink fluid above the settled cells means haemolysis: discard them."
     }
    ],
@@ -234,42 +234,42 @@
   {
    "n": 5,
    "title": "Controls",
-   "start": 137.407,
-   "dur": 33.611,
+   "start": 150.613,
+   "dur": 35.194,
    "sent": [
     {
      "t": 0.9,
-     "d": 2.72,
+     "d": 3.158,
      "text": "Controls ensure the validity of the test."
     },
     {
-     "t": 3.94,
-     "d": 3.389,
+     "t": 4.378,
+     "d": 3.1,
      "text": "The positive control should always clump the cells."
     },
     {
-     "t": 7.649,
-     "d": 2.281,
+     "t": 7.798,
+     "d": 1.834,
      "text": "The negative control never should."
     },
     {
-     "t": 10.25,
-     "d": 6.03,
+     "t": 9.952,
+     "d": 6.188,
      "text": "The red cell control, just buffer and cells, shows normal settling without self-clumping."
     },
     {
-     "t": 16.6,
-     "d": 5.768,
+     "t": 16.46,
+     "d": 7.279,
      "text": "WOAH says to run positive and negative control antigens with each test, as appropriate."
     },
     {
-     "t": 22.688,
-     "d": 5.301,
+     "t": 24.059,
+     "d": 5.445,
      "text": "The USDA protocol stores diluted positive control antigen at 4 degrees."
     },
     {
-     "t": 28.309,
-     "d": 3.683,
+     "t": 29.824,
+     "d": 3.75,
      "text": "For other controls, follow the supplier's instructions."
     }
    ],
@@ -296,52 +296,52 @@
   {
    "n": 6,
    "title": "Plates",
-   "start": 171.019,
-   "dur": 39.341,
+   "start": 185.807,
+   "dur": 42.347,
    "sent": [
     {
      "t": 0.9,
-     "d": 5.016,
+     "d": 5.399,
      "text": "The test happens in a plastic plate, where cells settle into a pattern we can read."
     },
     {
-     "t": 6.236,
-     "d": 3.345,
+     "t": 6.619,
+     "d": 5.039,
      "text": "WOAH's recommended example uses V-bottom wells."
     },
     {
-     "t": 9.9,
-     "d": 4.744,
+     "t": 11.978,
+     "d": 5.851,
      "text": "Cells settle faster there, with better contrast, than in U-bottom wells."
     },
     {
-     "t": 14.965,
-     "d": 3.774,
+     "t": 18.149,
+     "d": 3.355,
      "text": "U-bottom plates can be used, but read them with care."
     },
     {
-     "t": 19.059,
-     "d": 2.34,
+     "t": 21.824,
+     "d": 2.148,
      "text": "No clumping gives a sharp button."
     },
     {
-     "t": 21.718,
-     "d": 2.187,
+     "t": 24.292,
+     "d": 2.09,
      "text": "Clumping gives a diffuse film."
     },
     {
-     "t": 24.226,
-     "d": 4.763,
+     "t": 26.702,
+     "d": 4.899,
      "text": "When the plate is tilted, cells that have not clumped stream in a tear shape."
     },
     {
-     "t": 29.309,
-     "d": 3.765,
+     "t": 31.921,
+     "d": 4.272,
      "text": "A lid or sealing tape covers the plate while cells settle."
     },
     {
-     "t": 33.394,
-     "d": 4.327,
+     "t": 36.513,
+     "d": 4.214,
      "text": "To store empty plates, follow the manufacturer's instructions."
     }
    ],
@@ -376,47 +376,47 @@
   {
    "n": 7,
    "title": "Pipettes and tips",
-   "start": 210.36,
-   "dur": 31.364,
+   "start": 228.154,
+   "dur": 32.066,
    "sent": [
     {
      "t": 0.9,
-     "d": 4.79,
+     "d": 4.957,
      "text": "Micropipettes are precision instruments that use disposable plastic tips."
     },
     {
-     "t": 6.01,
-     "d": 2.439,
+     "t": 6.177,
+     "d": 2.612,
      "text": "They are there to move liquid into the wells."
     },
     {
-     "t": 8.769,
-     "d": 3.263,
+     "t": 9.109,
+     "d": 3.599,
      "text": "A multichannel pipette fills several wells at once."
     },
     {
-     "t": 12.352,
-     "d": 3.072,
+     "t": 13.028,
+     "d": 3.204,
      "text": "Check that every tip holds the same volume."
     },
     {
-     "t": 15.744,
-     "d": 4.652,
+     "t": 16.552,
+     "d": 4.772,
      "text": "In use, keep the pipette upright, so liquid does not run into the shaft."
     },
     {
-     "t": 20.716,
-     "d": 2.095,
+     "t": 21.644,
+     "d": 2.136,
      "text": "Do not leave it lying on the bench."
     },
     {
-     "t": 23.131,
-     "d": 1.637,
+     "t": 24.1,
+     "d": 1.544,
      "text": "Never pipette by mouth."
     },
     {
-     "t": 25.088,
-     "d": 4.656,
+     "t": 25.964,
+     "d": 4.481,
      "text": "To store pipettes and tips, follow the manufacturer's instructions."
     }
    ],
@@ -443,32 +443,32 @@
   {
    "n": 8,
    "title": "Centrifuge and refrigerator",
-   "start": 241.724,
-   "dur": 26.101,
+   "start": 260.22,
+   "dur": 28.715,
    "sent": [
     {
      "t": 0.9,
-     "d": 2.814,
+     "d": 3.506,
      "text": "The centrifuge is there for washing red cells."
     },
     {
-     "t": 4.034,
-     "d": 5.374,
+     "t": 4.726,
+     "d": 5.77,
      "text": "It spins them into a pellet, and the PBS and the pale buffy coat above are removed."
     },
     {
-     "t": 9.728,
-     "d": 5.284,
+     "t": 10.816,
+     "d": 6.827,
      "text": "The refrigerator in the USDA protocol runs at 4 degrees, plus or minus 2."
     },
     {
-     "t": 15.333,
-     "d": 5.122,
+     "t": 17.963,
+     "d": 5.108,
      "text": "It holds Alsever's solution, red cells and diluted positive control."
     },
     {
-     "t": 20.774,
-     "d": 3.706,
+     "t": 23.391,
+     "d": 3.704,
      "text": "Look after both machines as the manufacturer instructs."
     }
    ],
@@ -491,42 +491,42 @@
   {
    "n": 9,
    "title": "Personal protective equipment",
-   "start": 267.824,
-   "dur": 46.773,
+   "start": 288.935,
+   "dur": 50.461,
    "sent": [
     {
      "t": 0.9,
-     "d": 10.048,
+     "d": 10.228,
      "text": "Basic personal protective equipment, or PPE, means a long-sleeved coat or gown, closed-toe footwear, disposable gloves and safety glasses."
     },
     {
-     "t": 11.268,
-     "d": 2.145,
+     "t": 11.448,
+     "d": 1.846,
      "text": "Take them off when leaving the lab."
     },
     {
-     "t": 13.734,
-     "d": 3.142,
+     "t": 13.614,
+     "d": 3.413,
      "text": "Masks or respirators depend on the risk assessment."
     },
     {
-     "t": 17.196,
-     "d": 5.898,
+     "t": 17.347,
+     "d": 6.525,
      "text": "Work that may splash or create aerosols needs a biosafety cabinet or similar containment."
     },
     {
-     "t": 23.414,
-     "d": 6.074,
+     "t": 24.192,
+     "d": 7.221,
      "text": "Newcastle disease viruses may infect people, usually causing transient conjunctivitis."
     },
     {
-     "t": 29.808,
-     "d": 5.651,
+     "t": 31.733,
+     "d": 5.979,
      "text": "H5N1 influenza in people ranges widely, up to severe disease and death."
     },
     {
-     "t": 35.779,
-     "d": 9.374,
+     "t": 38.032,
+     "d": 10.809,
      "text": "Virus isolation that may involve high pathogenicity avian influenza needs stricter protection, including a respirator and a biosafety cabinet."
     }
    ],
@@ -549,32 +549,32 @@
   {
    "n": 10,
    "title": "Waste",
-   "start": 314.597,
-   "dur": 28.52,
+   "start": 339.396,
+   "dur": 29.33,
    "sent": [
     {
      "t": 0.9,
-     "d": 5.265,
+     "d": 5.805,
      "text": "Waste is autoclaved, incinerated or otherwise decontaminated before disposal."
     },
     {
-     "t": 6.485,
-     "d": 3.441,
+     "t": 7.025,
+     "d": 3.622,
      "text": "Infectious material never goes down a sink or drain."
     },
     {
-     "t": 10.245,
-     "d": 4.404,
+     "t": 10.967,
+     "d": 4.354,
      "text": "Sharps go into labelled containers that resist leaks and punctures."
     },
     {
-     "t": 14.97,
-     "d": 5.363,
+     "t": 15.641,
+     "d": 5.654,
      "text": "Contaminated material is labelled and moved in robust containers, without spills."
     },
     {
-     "t": 20.653,
-     "d": 6.247,
+     "t": 21.615,
+     "d": 6.095,
      "text": "On surfaces, do not rely on alcohol alone, and give disinfectants the right contact time."
     }
    ],
@@ -597,52 +597,52 @@
   {
    "n": 11,
    "title": "Limits, recap and next videos",
-   "start": 343.117,
-   "dur": 41.082,
+   "start": 368.726,
+   "dur": 42.592,
    "sent": [
     {
      "t": 0.9,
-     "d": 3.086,
+     "d": 3.042,
      "text": "Finally, what can the HA test not tell us?"
     },
     {
-     "t": 4.306,
-     "d": 3.769,
+     "t": 4.262,
+     "d": 3.657,
      "text": "It cannot tell infectious particles from degraded ones."
     },
     {
-     "t": 8.395,
-     "d": 6.491,
+     "t": 8.239,
+     "d": 6.536,
      "text": "It cannot name the virus: some other viruses and some bacteria also clump chicken red cells."
     },
     {
-     "t": 15.206,
-     "d": 6.107,
+     "t": 15.095,
+     "d": 6.711,
      "text": "So a positive result needs a further test, such as haemagglutination inhibition, or HI."
     },
     {
-     "t": 21.632,
-     "d": 2.87,
+     "t": 22.126,
+     "d": 3.425,
      "text": "A negative result does not exclude virus."
     },
     {
-     "t": 24.823,
-     "d": 5.496,
+     "t": 25.871,
+     "d": 5.863,
      "text": "Some virulent Newcastle disease viruses from cormorants no longer clump chicken cells."
     },
     {
-     "t": 30.639,
-     "d": 3.009,
+     "t": 32.054,
+     "d": 2.891,
      "text": "That is our kit, from buffer to refrigerator."
     },
     {
-     "t": 33.968,
-     "d": 3.613,
+     "t": 35.265,
+     "d": 3.947,
      "text": "Next time: the rapid test, then the full test."
     },
     {
-     "t": 37.901,
-     "d": 1.56,
+     "t": 39.532,
+     "d": 1.44,
      "text": "Thank you for watching."
     }
    ],
