@@ -1,0 +1,37 @@
+TITLE
+Inside the Lab: What You Need for the Haemagglutination (HA) Test
+
+DESCRIPTION
+Inside the lab: what you need for the haemagglutination (HA) test. US texts write "hemagglutination".
+
+A short tour of the reagents and equipment behind the HA test, for veterinary students and residents who collect samples on poultry farms: what each item is, why it is there and how it is stored, plus the basics of protective equipment and waste.
+
+This is a teaching overview, not a working protocol. Follow your own laboratory's validated procedures and biosafety rules. Published manuals differ on some points, including how long washed red cells can be stored.
+
+Chapters:
+0:00 Opening: your sample arrives
+0:20 What the HA test shows
+0:59 Buffer: PBS
+1:33 Red blood cells and Alsever's solution
+2:30 Controls
+3:05 Plates
+3:48 Pipettes and tips
+4:20 Centrifuge and refrigerator
+4:48 Personal protective equipment
+5:39 Waste
+6:08 Limits, recap and next videos
+
+Sources:
+
+- WOAH Terrestrial Manual, Chapter 3.3.4, Avian influenza (2021). https://www.woah.org/fileadmin/Home/eng/Health_standards/tahm/3.03.04_AI.pdf
+- WOAH Terrestrial Manual, Chapter 1.1.4, Biosafety and biosecurity (2018 edition). https://www.woah.org/fileadmin/Home/eng/Health_standards/tahm/1.01.04_BIOSAFETY_BIOSECURITY.pdf
+- Grimes SE. A Basic Laboratory Manual for the Small-Scale Production and Testing of I-2 Newcastle Disease Vaccine. FAO RAP publication 2002/22. https://www.fao.org/4/ac802e/ac802e00.htm
+- USDA Center for Veterinary Biologics. VIRPRO0096.06, Detection of Hemagglutinating Viruses (2018). https://www.aphis.usda.gov/sites/default/files/VIRPRO0096.pdf
+- Miller JM et al. Guidelines for Safe Work Practices in Human and Animal Medical Diagnostic Laboratories. MMWR Suppl 2012;61(1). https://www.cdc.gov/mmwr/preview/mmwrhtml/su6101a1.htm
+- Wilson G et al. PLoS One 2017;12(6):e0179939. https://doi.org/10.1371/journal.pone.0179939
+- Miller PJ, Torchetti MK. Methods Mol Biol 2014;1161:235-9. https://doi.org/10.1007/978-1-4939-0758-8_19
+- Alexander DJ. Rev Sci Tech 2000;19(2):443-62. https://doi.org/10.20506/rst.19.2.1231
+- Drehoff CC et al. MMWR 2024;73(34):734-9. https://doi.org/10.15585/mmwr.mm7334a1
+- Tran LNT et al. Biomolecules 2024;14(7):813. https://doi.org/10.3390/biom14070813
+
+Narration: computer-generated voice (Piper, ljspeech). Drawings: original, schematic, not to scale.
