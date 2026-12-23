@@ -99,6 +99,7 @@ Checked 22 December 2026. Every fact in the script carries one of these numbers.
 - N4. That positive control antigen is usually inactivated.
 - N5. Newcastle chapter of the WOAH Manual (3.3.10): the site refused the download, so it was not read.
 - N6. The exact spike shapes in the 3D model (three-part haemagglutinin, four-part neuraminidase, their lengths and ratio) are drawn from general knowledge; the full text of Harris 2006 could not be opened.
+- N7. In the 3D film the "degraded" virus is drawn as an open, half-empty shell, and the Newcastle disease virus as a plain green ball with short spikes. Both are symbols to tell them apart, not measured shapes. The tear shape, the thickness of the buffy coat and the colours are also schematic.
 
 ## Where sources disagree
 - D1. Storage of washed cells in PBS: USDA up to 1 week, FAO 1-2 days (F19, F20). The preparations differ in strength.

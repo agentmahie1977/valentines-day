@@ -69,6 +69,8 @@ def caption(t):
     return sprite(('c',t),f)
 NOTE=lambda:sprite('note',lambda:(lambda s:(ImageDraw.Draw(s).text((4,18),'Schematic, not to scale',font=F(22,0),fill=(255,255,255,215),anchor='lm'),s)[1])(Image.new('RGBA',(300,36))))
 SCH={'2','3b','5','6b','6c','6d','8b','9f','11a','11b','11c','11d'}
+# label tidying after render: (shot, start of text) -> new dx, dy, and shift of the pointed-at spot (all in pixels)
+FIX={('4c','washed'):(-270,-60,-60,0),('2e','your swab'):(-20,-95,120,20),('2e','→'):(0,0,-32,0),('10c','labelled'):(-330,60,-70,60),('9g','biosafety'):(0,-250,0,-120),('10e','do not'):(40,110,0,165)}
 def overlay(img,k,I,fi,T,full=False,hold=0):
     "fi = position in the rendered frames; T = film time"
     z=1+.0032*hold;w,h=img.size
@@ -81,7 +83,7 @@ def overlay(img,k,I,fi,T,full=False,hold=0):
         sp=tag(nb(l['text']));tw,th=sp.size;q=I['anchors'][min(len(I['anchors'])-1,int(round(fi)))].get(str(j))
         if q is None:x,y=l['dx'],l['dy'];x=max(tw/2+16,min(x,1378-tw/2))
         else:
-            px,py=q[0]*W,q[1]*H;px=W*.4+(px-W*.4)*z;py=H*.45+(py-H*.45)*z;x=max(tw/2+16,min(px+l['dx'],1378-tw/2));y=max(th/2+12,min(py+l['dy'],H-175))
+            fx=next((v for (a1,b1),v in FIX.items() if a1==k and l['text'].startswith(b1)),(l['dx'],l['dy'],0,0));l=dict(l,dx=fx[0],dy=fx[1]);px,py=q[0]*W+fx[2],q[1]*H+fx[3];px=W*.4+(px-W*.4)*z;py=H*.45+(py-H*.45)*z;x=max(tw/2+16,min(px+l['dx'],1378-tw/2));y=max(th/2+12,min(py+l['dy'],H-175))
             if l['text'] not in('tick','cross','→','?') and (abs(px-x)>tw/2+14 or abs(py-y)>th/2+14):
                 ex=max(x-tw/2,min(px,x+tw/2));ey=y if abs(ex-px)>1 else y+(29 if py>y else -29);c=int(235*a);d.line([(ex,ey),(px,py)],fill=(255,255,255,c),width=3);d.ellipse([px-7,py-7,px+7,py+7],fill=(255,255,255,c))
         paste(im,sp,x-tw/2,y-th/2,a)

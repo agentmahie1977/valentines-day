@@ -260,7 +260,7 @@ def _():
     microlight()
     for x,b in((-3.5,False),(3.5,True)):
         for i in(-1,0,1):redcell((x+(i*.15),.4,i*2.35+.3),(math.pi/2-.55,.05*i,.1*i),.82)
-        for j in(-.5,.5):v=virus(5+int(j*2),190,broken=b);v.scale=(.29,)*3;v.location=(x+.1,-.55,j*2.35+.3);v.rotation_euler=(-.9,.5,j) if b else (1,j,0)
+        for j in(-.5,.5):v=virus(5+int(j*2),190,broken=b);v.scale=(.29,)*3;v.location=(x+.1,-.55,j*2.35+.3);v.rotation_euler=(1.15,.45*(1 if j>0 else -1),0) if b else (1,j,0)
     cam((0,-14,1.2),(0,0,.2),42,(0,-.5,.2),1.2,1.42,.7,.1,.12);return None,[L('infectious particles',(-3.4,-.8,3.6),0,-70,68,.35),L('degraded particles',(3.6,-.8,3.6),0,-70,68,.65),L('both can clump cells',None,650,800,68,.7)]
 @shot('11c',69)
 def _():
