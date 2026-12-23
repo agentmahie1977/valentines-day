@@ -281,6 +281,12 @@ if __name__=='__main__':
         for i in range(n):# anchors for every frame, so labels follow the objects
             k=i/(n-1);mv and mv(k);camat(k);A.append(project({str(j):(l['at']() if callable(l['at']) else l['at']) for j,l in enumerate(labs) if l['at'] is not None}))
         json.dump(dict(s0=s0,n=n,labels=[{**l,'at':None} for l in labs],anchors=A),open(f'{d}/a.json','w'))
+        if ev=='half': # true in-between frames (25 fps) for shots with fast movement
+            for i in range(n-1):
+                p=f'{d}/h{i:04d}.png'
+                if os.path.exists(p) and os.path.getsize(p)>9000:continue
+                k=(i+.5)/(n-1);mv and mv(k);camat(k);lib.sc.render.filepath=p+'.tmp.png';bpy.ops.render.render(write_still=True);os.replace(p+'.tmp.png',p)
+            print('HALF',key,round(time.time()-t,1),flush=True);continue
         for i in ([n-1] if ev=='last' else [0,n//2,n-1] if ev=='3' else range(0,n)):
             p=f'{d}/{i:04d}.png'
             if ev=='1' and os.path.exists(p) and os.path.getsize(p)>9000:continue # resume

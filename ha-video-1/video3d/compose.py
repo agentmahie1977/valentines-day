@@ -104,7 +104,12 @@ if __name__=='__main__':
         a,b=span(k);N=b-a;mv=2*(n-1)
         if N<mv+5:rate=(N-5)/mv # very short shot: play the move a little faster
         else:rate=1
-        rd=subprocess.Popen(['ffmpeg','-v','error','-framerate','12.5','-i',f'{src(k)}/%04d.png','-vf','minterpolate=fps=25:mi_mode=mci:mc_mode=aobmc:vsbmc=1,scale=1920:1080:flags=lanczos','-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE);fr=[]
+        HF=all(os.path.exists(f'{src(k)}/h{i:04d}.png') for i in range(n-1))
+        if HF: # real in-between frames were rendered: use them instead of estimating
+            t=f'{O}/seq_{k}';os.makedirs(t,exist_ok=True)
+            for i in range(2*n-1):
+                q=f'{t}/{i:04d}.png';os.path.lexists(q) and os.remove(q);os.symlink(os.path.abspath(f'{src(k)}/'+(f'h{i//2:04d}.png' if i%2 else f'{i//2:04d}.png')),q)
+        rd=subprocess.Popen(['ffmpeg','-v','error','-framerate','25' if HF else '12.5','-i',f'{O}/seq_{k}/%04d.png' if HF else f'{src(k)}/%04d.png','-vf',('' if HF else 'minterpolate=fps=25:mi_mode=mci:mc_mode=aobmc:vsbmc=1,')+'scale=1920:1080:flags=lanczos','-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE);fr=[]
         while True:
             q=rd.stdout.read(W*H*3)
             if len(q)<W*H*3:break
