@@ -86,12 +86,19 @@ Checked 22 December 2026. Every fact in the script carries one of these numbers.
 - F49. Do not leave pipettes lying on the bench where they can be knocked off and damaged. (FAO s2)
 - F50. The buffy coat is the pale layer of cells on top of the red cells. (USDA 3.3.1)
 
+**Shapes used in the 3D pictures (sources read as PubMed abstracts only)**
+- F51. Influenza A virions carry two kinds of surface spike, haemagglutinin and neuraminidase; particles are spherical or elongated. (Harris 2006, https://doi.org/10.1073/pnas.0607614103)
+- F52. A typical 130 nm influenza B virion carries about 460 spikes. (Katz 2014, https://doi.org/10.1371/journal.pone.0088288) The model uses fewer for clarity and is marked schematic.
+- F53. Avian red cells are nucleated and oval. (el-Mekawi 1993, https://doi.org/10.1515/jbcpp.1993.4.3.199)
+- F54. A chicken red cell model used semiaxes of 7.7, 4.0 and 1.85 micrometres; the 3D cells use these proportions. (Gimsa 2018, https://doi.org/10.1002/elps.201800192)
+
 ## Not verified: do not state as fact
 - N1. Avian red cells settle faster than mammalian cells. No source opened.
 - N2. How to store empty plates, pipettes and tips. No source found; say "follow the manufacturer's instructions".
 - N3. Shelf life of control antigen, PBS and Alsever's. Storage temperature found, time not found.
 - N4. That positive control antigen is usually inactivated.
 - N5. Newcastle chapter of the WOAH Manual (3.3.10): the site refused the download, so it was not read.
+- N6. The exact spike shapes in the 3D model (three-part haemagglutinin, four-part neuraminidase, their lengths and ratio) are drawn from general knowledge; the full text of Harris 2006 could not be opened.
 
 ## Where sources disagree
 - D1. Storage of washed cells in PBS: USDA up to 1 week, FAO 1-2 days (F19, F20). The preparations differ in strength.
