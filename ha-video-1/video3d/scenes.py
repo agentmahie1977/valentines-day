@@ -38,7 +38,7 @@ def s2():
     D=[round(close(Q[i],Q[j])[0],2) for i in range(6) for j in range(i)];print('CELL GAPS',D,'virus width',round(4.04*k,2));assert min(D)>.1
     for c in((-8,16,6),(9,18,-3),(10,20,7)):redcell(c,(1,c[0],.4),1.5)
     for i,p in enumerate(V):v=virus(i,190);v.location=p;v.scale=(k,)*3;v.rotation_euler=(i,i*2,i*.5)
-    camera((0,-14,1.6),(0,0,.6),42,(0,-.3,.6),.9);return {'virus':tuple(V[0]),'cell':(-3.6,-.6,1.9)}
+    camera((0,-14,1.6),(0,0,.6),42,(0,-.3,.6),.9,back=1.45,dx=.5);return {'virus':tuple(V[0]),'cell':(-3.6,-.6,1.9)}
 def s3():
     lab();put(bottle,(-1.6,0,0),.1,1.25,'PBS',sub='pH 7.0-7.4')
     lathe([(0,0),(1.25,0),(1.25,2.9),(1.3,2.95)],P('plas'),(2.1,.3,0),r=.15);lathe([(0,.06),(1.2,.06),(1.2,2.3),(0,2.3)],P('clear'),(2.1,.3,0),r=.1)
