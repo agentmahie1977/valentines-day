@@ -120,11 +120,14 @@ def camera(loc,to,lens=50,focus=None,f=2.8,shift=.1,back=1.22,dx=0):
 def lab(red=False):
     "bench, blurred room, studio light"
     world((.004,.018,.026),(.02,.1,.13),3)
-    b=mat('bench',(.012,.045,.055),.22,coat=.4);box(60,24,.4,b,(0,4,-.4),.05)
+    b=mat('bench',(.012,.045,.055),.22,coat=.4);box(70,46,.4,b,(0,-6,-.4),.05)
     wl=mat('wall',(.015,.085,.105),.8,col2=(.03,.15,.18),scale=.35);w=box(80,.3,30,wl,(0,17,-6),0)
     for i in range(7):# soft out-of-focus glows
         ball(.5,mat('glow%d'%(i%3),[(.2,.6,.7),(.8,.7,.5),(.15,.35,.6)][i%3],emit=.7),(-15+i*5+random.uniform(-1,1),15.5,random.uniform(3.5,8)),seg=16)
     light((-6,-7,9),1100,5,(1,.96,.9));light((9,3,7),1300,3.5,(.7,.85,1));light((3,-10,3),180,6,(.9,.95,1));light((-9,6,5),500,3,(.6,.9,1))
+def noglare():
+    for o in sc.objects:
+        if o.type=='LIGHT' and o.location.x>8:o.visible_glossy=False
 def setup(W,H,S):
     sc.render.engine='CYCLES';c=sc.cycles;c.samples=S;c.use_adaptive_sampling=True;c.adaptive_threshold=.1;c.max_bounces=5;c.transparent_max_bounces=24;c.use_denoising=True;c.denoiser='OPENIMAGEDENOISE';c.caustics_reflective=False;c.caustics_refractive=False;sc.render.use_persistent_data=True
     sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Medium High Contrast';sc.render.resolution_x=W;sc.render.resolution_y=H;sc.render.image_settings.file_format='PNG'
@@ -177,7 +180,7 @@ def plate(fill=lambda r,c:None):
     for i in range(8):text('ABCDEFGH'[i],.17,P('ink'),(-3.3,(3.5-i)*p,.745),(0,0,0))
     for i in range(12):text(str(i+1),.15,P('ink'),((i-5.5)*p,2.27,.745),(0,0,0))
 def lid():
-    g=P('plas');box(7.2,5.1,.05,g,(0,0,.3),.02)
+    g=glass('lidg',(.96,.985,1),.05);box(7.2,5.1,.05,g,(0,0,.3),.02)
     for x,y,w,d in((0,2.5,7.2,.06),(0,-2.5,7.2,.06),(-3.57,0,.06,5),(3.57,0,.06,5)):box(w,d,.3,g,(x,y,0),.02)
 def pip8(level=.55):
     "eight-channel pipette, tips end at z=0"
@@ -230,8 +233,10 @@ def fridge(door=1.9):
     with grab() as g:box(3.5,.25,6,w,(1.75,0,0),.08);box(.12,.15,1.6,P('steel'),(3.2,-.2,2.6),.04)
     e=g.put((-1.75,-1.5,0),(0,0,-door));light((0,-.6,5.6),60,1.6,(.9,.97,1),(0,0,0))
 # ---------- microscopic ----------
-def virus(seed=1,n=330,R=1.6):
-    rs=random.Random(seed);E=mat('env',(.16,.1,.42),.35,.3,bump=.5,scale=9,col2=(.28,.17,.6),coat=.4);H=mat('ha',(.75,.42,.08),.3,.25,bump=.35,scale=14,col2=(.9,.6,.2),coat=.5);A=mat('na',(.05,.42,.45),.3,.25,coat=.5);e=link(bpy.data.objects.new('v',None));ball(R,E,seg=96).parent=e
+def virus(seed=1,n=330,R=1.6,broken=False,generic=False):
+    rs=random.Random(seed);E=mat('env',(.16,.1,.42),.35,.3,bump=.5,scale=9,col2=(.28,.17,.6),coat=.4);H=mat('ha',(.75,.42,.08),.3,.25,bump=.35,scale=14,col2=(.9,.6,.2),coat=.5);A=mat('na',(.05,.42,.45),.3,.25,coat=.5)
+    if generic:E=mat('envg',(.05,.22,.12),.35,.3,bump=.5,scale=9,col2=(.1,.36,.2),coat=.4)  # plain stand-in, not an influenza model
+    e=link(bpy.data.objects.new('v',None));(lathe([(R*math.sin(t),-R*math.cos(t)) for t in [i*math.pi/60 for i in range(36)]]+[(R*.93*math.sin(t),-R*.93*math.cos(t)) for t in [i*math.pi/60 for i in range(35,-1,-1)]],E,r=0,seg=96) if broken else ball(R,E,seg=96)).parent=e
     if 'pr' not in M:
         def pj(t):
             Q=[]
@@ -243,7 +248,9 @@ def virus(seed=1,n=330,R=1.6):
             bpy.ops.object.select_all(action='DESELECT');[o.select_set(True) for o in Q];bpy.context.view_layer.objects.active=Q[0];bpy.ops.object.join();o=bpy.context.object;bpy.ops.object.transform_apply(location=True,rotation=True,scale=True);o.location=(0,0,-90);return o
         M['pr']=(pj(1),pj(0))
     for i in range(n):
-        z=1-2*(i+.5)/n;a=i*2.39996;r=math.sqrt(1-z*z);d=(Vector((r*math.cos(a),r*math.sin(a),z))+Vector([rs.gauss(0,.03) for _ in 'abc'])).normalized();o=inst(M['pr'][1 if rs.random()<.14 else 0],d*(R-.03),(.62,)*3,parent=e);along(o,d)
+        z=1-2*(i+.5)/n;a=i*2.39996;r=math.sqrt(1-z*z)
+        if broken and z>.2:continue
+        d=(Vector((r*math.cos(a),r*math.sin(a),z))+Vector([rs.gauss(0,.03) for _ in 'abc'])).normalized();o=inst(M['pr'][1 if generic or rs.random()<.14 else 0],d*(R-.03),(.62,)*3,parent=e);along(o,d)
     return e
 def redcell(loc,rot=(0,0,0),s=1):
     "bird red cell: oval, flattened, slight central bulge over the nucleus. Proportions 7.7 : 4.0 : 1.85 (Gimsa 2018)"
@@ -251,13 +258,13 @@ def redcell(loc,rot=(0,0,0),s=1):
     p=[(math.sin(t)*1.0,-(.26*math.cos(t)*(1+.45*math.exp(-(math.sin(t)/.38)**2)))) for t in [i*math.pi/40 for i in range(41)]];o=lathe(p,m,loc,r=0,seg=80,ang=180);o.scale=(3.0*s,1.56*s,1.91*s);o.rotation_euler=rot;return o
 def microlight():
     world((.025,.002,.006),(.17,.012,.026),5);light((-6,-7,8),1500,4,(1,.95,.9));light((8,3,6),1600,3,(.75,.85,1));light((5,-8,2),250,5,(1,.8,.8))
-def well(kind,mode,n=1500,seed=1):
+def well(kind,mode,n=1500,seed=1,rec=None,liquid=True,wall='plas'):
     "large see-through well with settled cells. kind V/U, mode neg/pos; tip at z=0"
     rs=random.Random(seed)
     if kind=='V':prof=[(.12,0),(1,1.25),(1,2.9)];R=lambda z:.12+.88*min(1,z/1.25)
     else:prof=[(math.sin(t)*1,1-math.cos(t)) for t in [i*math.pi/32 for i in range(17)]]+[(1,2.9)];R=lambda z:math.sqrt(max(0,1-(1-min(z,1))**2))
-    lathe([(0,0)]*(kind=='V')+prof,P('plas'),r=.04 if kind=='V' else 0,seg=96);rim=lathe([(1,2.86),(1.0,2.92),(1.14,2.92),(1.14,2.8)],P('frost'),r=.02,seg=96)
-    lathe([(0,2.3),(.99,2.3)],P('clear'),r=0,seg=96)
+    lathe([(0,0)]*(kind=='V')+prof,mat('cup',(.86,.9,.92),.3,coat=.4) if wall=='white' else P(wall),r=.04 if kind=='V' else 0,seg=96);rim=lathe([(1,2.86),(1.0,2.92),(1.14,2.92),(1.14,2.8)],P('frost'),r=.02,seg=96)
+    if liquid:lathe([(0,2.3),(.99,2.3)],P('clear'),r=0,seg=96)
     if 'mc' not in M:M['mc']=lathe([(math.sin(t),-.42*math.cos(t)) for t in [i*math.pi/10 for i in range(11)]],P('cells'),(0,0,-90),r=0,seg=14,ang=180)
     for i in range(n if mode=='pos' else n//2):
         a=rs.uniform(0,6.283);s=.036*rs.uniform(.85,1.1)
@@ -265,24 +272,56 @@ def well(kind,mode,n=1500,seed=1):
             u=math.sqrt(rs.random());z=1.2*u if kind=='V' else 1-math.sqrt(max(0,1-(u*.93)**2));r=R(z)-.035
         else:# sharp button at the lowest point
             z=.30*rs.random()**.6 if kind=='V' else .1*rs.random();r=(R(z)-.03)*math.sqrt(rs.random())*(1 if kind=='V' else .75)
-        inst(M['mc'],(r*math.cos(a),r*math.sin(a),z+.03),(s*1.35,s,s),[rs.uniform(-1,1) for _ in 'abc'])
+        o=inst(M['mc'],(r*math.cos(a),r*math.sin(a),z+.03),(s*1.35,s,s),[rs.uniform(-1,1) for _ in 'abc'])
+        if rec is not None:
+            zs=rs.uniform(max(.35,z),2.2);q=(R(zs)-.06)*math.sqrt(rs.random());b=rs.uniform(0,6.283);stay=rs.random()<.5;u=.12+.62*rs.random()**1.4
+            zt=.05+1.25*u;w=.27*(1-u/.8)*rs.uniform(-1,1);rec.append((o,Vector((q*math.cos(b),q*math.sin(b),zs)),o.location.copy(),o.location.copy() if stay else Vector((w,-math.sqrt(max(0,(R(zt)-.04)**2-w*w)),zt+.03)),rs.random()))
 # ---------- protective equipment on a faceless display figure ----------
-def figure(mask=False,gl=True):
+def figure(mask=False,gl=True,coat_only=False):
     sk=mat('dummy',(.42,.47,.5),.45,coat=.2);coat=mat('coat',(.82,.84,.86),.8,bump=.06,scale=40);gv=mat('glove',(.05,.28,.6),.42,.1,coat=.25);tr=mat('trs',(.03,.05,.08),.8)
-    h=meld([ball(.62,sk,(0,.04,7.0),(.84,.98,1.08)),ball(.42,sk,(0,-.12,6.62),(.92,.95,.95)),ball(.1,sk,(0,-.62,6.78),(.7,.8,1.2),16),pipe([(0,.08,5.6),(0,.06,6.6)],.27,sk,smooth=False)],sk,.05,6)
+    h=None if coat_only else meld([ball(.62,sk,(0,.04,7.0),(.84,.98,1.08)),ball(.42,sk,(0,-.12,6.62),(.92,.95,.95)),ball(.1,sk,(0,-.62,6.78),(.7,.8,1.2),16),pipe([(0,.08,5.6),(0,.06,6.6)],.27,sk,smooth=False)],sk,.05,6)
     b=lathe([(0,2.3),(1.02,2.3),(.92,3.6),(.84,4.3),(.98,5.2),(.8,5.72),(.3,5.95),(0,5.97)],coat,r=.35);b.scale=(1,.62,1)
     arms=[pipe([(s*.72,0,5.5),(s*1.12,0,5.1),(s*1.3,-.05,4.2),(s*1.36,-.3,3.35),(s*1.34,-.42,2.95)],.27,coat,[1.1,1.1,.95,.85,.85]) for s in(-1,1)]
     meld([b]+arms,coat,.045,7,.09)
     for s in(-1,1):# collar, hands, legs, shoes
         c=mesh('lap',[(s*.04,-.62,4.75),(s*.42,-.6,5.62),(s*.3,-.36,5.98),(s*.1,-.4,5.8)],[(0,1,2,3)],coat,False);k=c.modifiers.new('s','SOLIDIFY');k.thickness=.05;k=c.modifiers.new('b','BEVEL');k.width=.02
+        if coat_only:continue
         x=s*1.34;F=[pipe([(x,-.4,3.1),(x,-.45,2.75)],.2,gv,[1.05,.95],False),ball(.2,gv,(x,-.48,2.62),(.75,1,1.15),20)]
         for j in range(4):y=-.64+j*.105;F.append(pipe([(x,y,2.55),(x,y-.03,2.2),(x-s*.03,y+.02,1.98+.04*abs(j-1.5))],.052,gv))
         F.append(pipe([(x-s*.05,-.62,2.75),(x-s*.12,-.8,2.55),(x-s*.12,-.82,2.35)],.06,gv));meld(F,gv,.025,3)
         pipe([(s*.42,0,2.5),(s*.42,0,.3)],.3,tr,smooth=False);meld([ball(.34,P('dark'),(s*.45,-.28,.2),(.85,1.7,.7),24),pipe([(s*.45,.08,.1),(s*.45,.08,.55)],.3,P('dark'),smooth=False),box(.56,1.15,.14,P('dark'),(s*.45,-.25,0),.05)],P('dark'),.04,3)
     for z in(3.1,3.7,4.3):b_=lathe([(0,0),(.06,0),(.06,.03),(0,.03)],P('lab'),(.05,-.615,z),r=.01,seg=16);b_.rotation_euler=(math.pi/2,0,0)
-    if gl:
+    if gl and not coat_only:
         for q in(-1,1):o=box(.44,.05,.32,glass('gog',(.62,.86,.95),.35),(q*.25,-.70,6.86),.05);o.rotation_euler=(0,0,q*.25);pipe([(q*.46,-.62,7.06),(q*.60,-.3,7.08),(q*.57,.15,7.02)],.026,P('dark'))
         pipe([(-.47,-.64,7.17),(-.25,-.75,7.2),(.25,-.75,7.2),(.47,-.64,7.17)],.028,P('dark'))
     if mask:
         meld([ball(.36,P('white'),(0,-.45,6.55),(.95,.75,.85),32)],P('white'),.03,3)
         for z in(6.42,6.68):pipe([(-.3,-.45,z),(-.56,0,z+.1),(0,.62,z+.15),(.56,0,z+.1),(.3,-.45,z)],.018,P('yel'))
+
+# ---------- extra models for the moving shots ----------
+def chicken():
+    w=mat('feather',(.85,.83,.78),.8,.1,bump=.35,scale=9);c=mat('comb',(.65,.02,.02),.45,.2);y=mat('leg',(.8,.5,.08),.5)
+    meld([ball(.95,w,(0,0,1.75),(1.25,.82,.88)),ball(.6,w,(.75,0,2.0),(.9,.9,1.05)),pipe([(.8,0,2.0),(1.12,0,2.6),(1.15,0,3.05)],.36,w,[1.3,1,.8]),ball(.33,w,(1.2,0,3.12)),pipe([(-.7,0,1.95),(-1.35,0,2.5),(-1.6,0,3.0)],.42,w,[1.2,1,.55]),pipe([(-.7,.2,1.95),(-1.4,.2,2.3),(-1.75,.15,2.7)],.3,w,[1.2,1,.5]),pipe([(-.7,-.2,1.95),(-1.4,-.2,2.3),(-1.75,-.15,2.7)],.3,w,[1.2,1,.5])],w,.05,6)
+    for q in(-1,1):o=ball(.6,w,(-.1,q*.68,1.8),(1.25,.28,.75),32);o.rotation_euler=(0,.25,0)
+    meld([ball(.13,c,(1.02+i*.14,0,3.47+[0,.1,.12,.03][i]),(.8,.45,1.5),16) for i in range(4)]+[ball(.13,c,(1.2,0,3.4),(1.9,.45,.8),16)],c,.025,3)
+    for q in(-1,1):ball(.1,c,(1.42,q*.07,2.84),(.7,.5,1.5),16);ball(.045,P('ink'),(1.33,q*.27,3.2),seg=16);pipe([(.1,q*.3,1.2),(.15,q*.3,.6),(.1,q*.3,.06)],.07,y);[pipe([(.1,q*.3,.08),(.1+.42*math.cos(a),q*.3+.42*math.sin(a),.04)],.045,y,smooth=False) for a in(-.5,0,.5,3.14)]
+    b=lathe([(0,0),(.12,0),(0,.32)],y,(1.48,0,3.1),r=.02,seg=20);b.rotation_euler=(0,1.7,0)
+def egg():
+    m=mat('egg',(.82,.68,.5),.5,.25,bump=.05,scale=40);p=[]
+    for i in range(41):t=i*math.pi/40;p.append((.8*math.sin(t)*(1-.13*math.cos(math.pi-t)),1.05-1.05*math.cos(t)))
+    lathe(p,m,(0,0,.12),r=0,ang=180);lathe([(.35,0),(.42,0),(.36,.22),(.3,.22)],P('lab'),r=.02)
+def swab():
+    pipe([(0,0,.0),(0,0,3.2)],.05,P('white'),smooth=False);ball(.15,mat('cotton',(.88,.88,.85),.95,bump=.5,scale=20),(0,0,3.25),(1,1,1.8),32)
+def sink():
+    m=P('steel');b=mat('ctr',(.5,.55,.58),.4,coat=.3)
+    for x,y,w,d in((0,2.0,7,1.2),(0,-2.0,7,1.2),(-2.75,0,1.5,3),(2.75,0,1.5,3)):box(w,d,1.6,b,(x,y,0),.05)
+    box(4.1,2.9,.08,m,(0,0,.25),.02)
+    for x,y,w,d in((0,1.41,4.1,.06),(0,-1.41,4.1,.06),(-2.02,0,.06,2.8),(2.02,0,.06,2.8)):box(w,d,1.4,m,(x,y,.25),.01)
+    lathe([(0,.0),(.26,0),(.3,.03)],P('dark'),(0,0,.34),r=.01);pipe([(0,1.9,1.6),(0,1.9,3.2),(0,1.5,3.75),(0,.8,3.7),(0,.6,3.2)],.12,m);lathe([(0,0),(.3,0),(.3,.1),(0,.1)],m,(0,1.9,1.6),r=.03)
+def clock():
+    o=[lathe([(0,0),(1.3,0),(1.3,.22),(1.2,.22),(1.2,.12),(0,.12)],P('white'),r=.03)]
+    for i in range(12):a=i*math.pi/6;b=box(.06,.24,.02,P('ink'),(1.0*math.sin(a),1.0*math.cos(a),.12),0);b.rotation_euler=(0,0,-a)
+    h=link(bpy.data.objects.new('hand',None));b=box(.07,.85,.03,P('redp'),(0,.38,.15),.01);b.parent=h;lathe([(0,.1),(.09,.1),(.09,.2),(0,.2)],P('ink'),r=.01);return h
+def card(head,big,small,col):
+    box(2.5,.12,2.9,P('paper'),(0,0,0),.05);box(2.52,.14,.7,P(col),(0,0,2.22),.04);text(head,.36,P('white'),(0,-.08,2.56));text(big,.4,P('ink'),(0,-.07,1.45))
+    for i,l in enumerate(small.split('|')):text(l,.22,P('ink'),(0,-.07,.85-i*.32))

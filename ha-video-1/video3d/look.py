@@ -65,7 +65,7 @@ light((-6,-7,8),1500,4,(1,.95,.9));light((8,3,6),1600,3,(.75,.85,1));light((5,-8
 w=bpy.data.worlds.new('w');sc.world=w;w.use_nodes=True;N=w.node_tree.nodes;L=w.node_tree.links
 tc=N.new('ShaderNodeTexCoord');t=N.new('ShaderNodeTexNoise');t.inputs['Scale'].default_value=5;t.inputs['Detail'].default_value=2;q=N.new('ShaderNodeValToRGB');q.color_ramp.elements[0].position=.35;q.color_ramp.elements[1].position=.72;q.color_ramp.elements[0].color=(.025,.002,.006,1);q.color_ramp.elements[1].color=(.17,.012,.026,1)
 L.new(tc.outputs['Generated'],t.inputs['Vector']);L.new(t.outputs['Fac'],q.inputs['Fac']);L.new(q.outputs['Color'],N['Background'].inputs[0])
-bpy.ops.object.camera_add(location=(0,-12,2.4));cam=bpy.context.object;sc.camera=cam;cam.data.lens=42;cam.data.dof.use_dof=True;cam.data.dof.aperture_fstop=.35
+bpy.ops.object.camera_add(location=(0,-12,2.4));cam=bpy.context.object;sc.camera=cam;cam.data.lens=42;cam.data.shift_x=.1;cam.data.shift_y=-.03;cam.data.dof.use_dof=True;cam.data.dof.aperture_fstop=.35
 print('BUILT',flush=True);sc.render.engine='CYCLES';cy=sc.cycles;cy.samples=S;cy.use_adaptive_sampling=True;cy.adaptive_threshold=.1;cy.max_bounces=4;sc.render.use_persistent_data=True
 try: cy.use_denoising=True;cy.denoiser='OPENIMAGEDENOISE'
 except Exception as e: print('NO DENOISER',e);cy.use_denoising=False
@@ -75,5 +75,5 @@ ease=lambda x:(lambda u:u*u*(3-2*u))(max(0,min(1,x)))
 for f in range(F0,F1,ST):
     q=f/max(1,TOT-1);k=ease(q/.62)
     G.location=(-.5*(1-k),.0,.70+1.7*(1-k)+.02*math.sin(f*.12)*(1-k));G.rotation_euler=(.35*(1-k),.5*(1-k),.25*q)
-    e=ease(q);cam.location=(1.2*(1-e),-13.2+3.2*e,2.7-1.1*e);tg=Vector((0,0,1.0-.55*e));along(cam,cam.location-tg);cam.data.dof.focus_distance=(cam.location-Vector((0,-1.2,.2))).length
+    e=ease(q);cam.location=(1.2*(1-e),-14.2+3.2*e,2.7-1.1*e);tg=Vector((0,0,1.0-.55*e));along(cam,cam.location-tg);cam.data.dof.focus_distance=(cam.location-Vector((0,-1.2,.2))).length
     sc.render.filepath=f'{out}/{f:04d}.png';t=time.time();bpy.ops.render.render(write_still=True);print('RENDER_S',f,round(time.time()-t,1),flush=True)
