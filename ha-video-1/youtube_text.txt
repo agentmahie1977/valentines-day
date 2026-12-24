@@ -34,4 +34,8 @@ Sources:
 - Drehoff CC et al. MMWR 2024;73(34):734-9. https://doi.org/10.15585/mmwr.mm7334a1
 - Tran LNT et al. Biomolecules 2024;14(7):813. https://doi.org/10.3390/biom14070813
 
-Narration: computer-generated voice (Piper, ljspeech). Drawings: original, schematic, not to scale.
+Red cell proportions and influenza virus surface spikes in the 3D pictures (abstracts, via PubMed):
+- Gimsa 2018. https://doi.org/10.1002/elps.201800192
+- Harris 2006. https://doi.org/10.1073/pnas.0607614103
+
+Narration: computer-generated voice (Piper, ljspeech). Pictures: original 3D animation made in Blender; schematic, not to scale. Exact spike shapes, the "degraded" virus and the Newcastle disease virus are illustrative symbols, not measured structures.
